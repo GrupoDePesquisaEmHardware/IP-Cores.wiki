@@ -1,4 +1,4 @@
-# Display de 7 Segmentos
+# Equipe
 Autor(es): Laíssa Maria Almeida Gabínio e Otávio Augusto Cunha Barbosa
 
 Orientadores(es): Samaherni Morais Dias 
