@@ -1,7 +1,7 @@
-# Equipe
-Autor(es): Laíssa Maria Almeida Gabínio e Otávio Augusto Cunha Barbosa
+### Autor(es): Laíssa Maria Almeida Gabínio e Otávio Augusto Cunha Barbosa
 
-Orientadores(es): Samaherni Morais Dias 
+### Orientador(es): Samaherni Morais Dias 
+
 # INTRODUÇÃO
 
 <p align="justify"> 
